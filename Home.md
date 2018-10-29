@@ -1,15 +1,15 @@
-Welcome to the **TINC** (Telepathy IN Creative) !
+### Welcome to the **TINC** (Telepathy IN Creative) !
 
 ***
 
-**1.Main Goal**
+## **1.Main Goal**
 * Creativity Enhancement
 * Fun
 
 
 ***
 
-**2.Key features**<br>
+## **2.Key features**<br>
 
 1. Select 1st player<br>
 - by rock paper scissor<br>
@@ -22,22 +22,22 @@ Welcome to the **TINC** (Telepathy IN Creative) !
 
 
 ***
-**3.Technology**<br>
+## **3.Technology**<br>
 > G.U.I - Java swing<br>
 > Chat Service - Socket Programming for multithread<br>
 > Database - Use JDBC<br>
 > BGM - Javax<br>
 
 ***
-**4.Contents**
+## **4.Contents**
 `not updated`
 
 
 ***
-**5.Member information & role**<br>
+## **5.Member information & role**<br>
 [Member Info & role](https://github.com/choijinkyung/TINC/wiki/Member-Information-&-Role)
 
 ***
-**6.OTHERS**
+## **6.OTHERS**
 
 
