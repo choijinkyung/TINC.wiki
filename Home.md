@@ -1,1 +1,1 @@
-Welcome to the TINC wiki!
+Welcome to the **TINC** (Telepathy IN Creative) !
