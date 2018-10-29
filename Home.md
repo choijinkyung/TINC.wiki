@@ -1,5 +1,6 @@
 ![](https://github.com/choijinkyung/TINC/blob/master/img/tinc.png)
-## **TINC** (Telepathy IN Creative) !
+
+## **TINC** (Telepathy IN Creative) ! 
 
 ***
 
@@ -38,6 +39,6 @@
 [Member Info & role](https://github.com/choijinkyung/TINC/wiki/Member-Information-&-Role)
 
 ***
-##**TimeLine**<br>
-![](https://github.com/choijinkyung/TINC/blob/master/img/timeline.png)
+## **TimeLine**<br>
+[Watch TimeLine](https://github.com/choijinkyung/TINC/wiki/Timeline)
 
