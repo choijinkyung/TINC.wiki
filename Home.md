@@ -9,16 +9,9 @@
 
 ***
 
-## **2.Key features**<br>
+## **2.Roles of server and client**<br>
 
-1. Select 1st player<br>
-- by rock paper scissor<br>
-2. Problem inference by competition<br>
-- 1 vs 1 matching<br>
-3. A lot of people can enjoy<br>
-- by selecting problem level(easy,normal,hard)<br>
-4. Have many Item function and Mission.
-
+![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
 
 
 ***
@@ -38,6 +31,5 @@
 [Member Info & role](https://github.com/choijinkyung/TINC/wiki/Member-Information-&-Role)
 
 ***
-## **6.OTHERS**
 
 
