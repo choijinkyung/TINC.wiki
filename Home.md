@@ -1,28 +1,28 @@
-## Welcome to the **TINC** (Telepathy IN Creative) !
+![](https://github.com/choijinkyung/TINC/blob/master/img/tinc.png)
+## **TINC** (Telepathy IN Creative) !
 
 ***
 
-## **1.Main Goal**
-* Creativity Enhancement
-* Fun
+## **Main Goal**
+![](https://github.com/choijinkyung/TINC/blob/master/img/goal.png)
 
 
 ***
 
-## **2.Roles of server and client**<br>
+## **Roles of server and client**<br>
 
-![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
+https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png
 
 
 ***
-## **3.Technology**<br>
+## **Technology**<br>
 > G.U.I - Java swing<br>
 > Chat Service - Socket Programming for multithread<br>
 > Database - Use JDBC<br>
 > BGM - Javax<br>
 
 ***
-## **4.Contents**
+## **Contents**
 
 ### Game Rule
 1. Two users are ordered to play **"rock-paper-scissor"**. <br>
@@ -34,9 +34,10 @@
 
 
 ***
-## **5.Member information & role**<br>
+## **Member information & role**<br>
 [Member Info & role](https://github.com/choijinkyung/TINC/wiki/Member-Information-&-Role)
 
 ***
-
+##**TimeLine**<br>
+![](https://github.com/choijinkyung/TINC/blob/master/img/timeline.png)
 
