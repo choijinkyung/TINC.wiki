@@ -1,7 +1,7 @@
 
 ***
 **Game Rule**
-1. Two users are ordered to play "rock-paper-scissor". <br>
+1. Two users are ordered to play > rock-paper-scissor> . <br>
 2. The first user takes a word card and chooses a word that matches his "difficulty".<br>
 3. The first user "chooses pictures" that are associated with words on the picture board.<br>
 4. Through a combination of pictures, the opponent guesses which words the first user has chosen (within 5 minutes!)<br>
