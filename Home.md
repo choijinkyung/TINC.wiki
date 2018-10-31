@@ -35,7 +35,7 @@ A game that guess a given word with a combination of pictures!
 ***
 ## **Contents**
 
-# Game Rule
+### Game Rule
 1. Two users are ordered to play **"rock-paper-scissor"**. <br>
 2. The first user takes a word card and chooses a word that matches his **"difficulty"**.<br>
 3. The first user **"chooses pictures"** that are associated with words on the picture board.<br>
@@ -44,7 +44,7 @@ A game that guess a given word with a combination of pictures!
 6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br><br>
 
 
-#  Roles of server and client<br>
+### Roles of server and client<br>
 
 ![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
 
