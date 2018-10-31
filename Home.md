@@ -26,9 +26,10 @@
 5. If the answer is correct, the first user scores **"three points"**, while the opponent scores the **"dice"**.<br>
 6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br><br>
 
-###  **Roles of server and client**<br>
+###  Roles of server and client<br>
 
 ![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
+
 
 ***
 ## **Member information & role**<br>
