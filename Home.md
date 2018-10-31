@@ -6,12 +6,15 @@
 
 # **What is a TINC?**
 ## Summary
-A game that guess a given word with a combination of pictures!<br><br>
+```
+A game that guess a given word with a combination of pictures!
+```
+
 ## Example
 ![](https://github.com/choijinkyung/TINC/blob/master/img/KakaoTalk_20181031_174306208.png)
-answer) Titanic <br>
+```answer) Titanic``` <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/KakaoTalk_20181031_174303398.png)
-answer) wedding <br><br>
+```answer) wedding``` <br><br>
 
 ## Main Goal
 ![](https://github.com/choijinkyung/TINC/blob/master/img/goal.png)
@@ -19,10 +22,15 @@ answer) wedding <br><br>
 
 ***
 ## **Technology**<br>
-> G.U.I - Java swing<br>
-> Chat Service - Socket Programming for multithread<br>
-> Database - Use JDBC<br>
-> BGM - Javax<br>
+```
+ G.U.I - Java swing
+
+ Chat Service - Socket Programming for multithread
+
+ Database - Use JDBC
+
+ BGM - Javax
+```
 
 ***
 ## **Contents**
@@ -35,16 +43,16 @@ answer) wedding <br><br>
 5. If the answer is correct, the first user scores **"three points"**, while the opponent scores the **"dice"**.<br>
 6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br><br>
 
+
 ##  Roles of server and client<br>
 
 ![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
 
 
 ***
-## **Member information & role**<br>
-[Member Info & role](https://github.com/choijinkyung/TINC/wiki/Member-Information-&-Role)
+## **[Member information & role](https://github.com/choijinkyung/TINC/wiki/Member-Information-&-Role)**<br>
+
 
 ***
-## **TimeLine**<br>
-[Watch TimeLine](https://github.com/choijinkyung/TINC/wiki/Timeline)
+## **[TimeLine](https://github.com/choijinkyung/TINC/wiki/Timeline)**<br>
 
