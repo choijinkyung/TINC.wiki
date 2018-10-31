@@ -9,13 +9,6 @@
 
 
 ***
-
-## **Roles of server and client**<br>
-
-![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
-
-
-***
 ## **Technology**<br>
 > G.U.I - Java swing<br>
 > Chat Service - Socket Programming for multithread<br>
@@ -31,8 +24,11 @@
 3. The first user **"chooses pictures"** that are associated with words on the picture board.<br>
 4. Through a combination of pictures, the oppnent **"guesses"** which words the first user has chosen (_within 5 minutes!_)<br>
 5. If the answer is correct, the first user scores **"three points"**, while the opponent scores the **"dice"**.<br>
-6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br>
+6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br><br>
 
+###  **Roles of server and client**<br>
+
+![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
 
 ***
 ## **Member information & role**<br>
