@@ -1,4 +1,4 @@
-# **What is a TINC?**
+
 ## Summary
 ```
 A game that guess a given word with a combination of pictures!
