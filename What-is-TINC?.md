@@ -12,10 +12,20 @@ A game that guess a given word with a combination of pictures!
 6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br><br>
 
 ## Example
-![](https://github.com/choijinkyung/TINC/blob/master/img/KakaoTalk_20181031_174306208.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/rsp1.png)
+<br>
+![](https://github.com/choijinkyung/TINC/blob/master/img/rsp2.png)
+<br>
+```Game Start!!  Example of the game word for (Titanic & Wedding)```
+<br>
+![](https://github.com/choijinkyung/TINC/blob/master/img/gameex1.png)
 ```answer) Titanic``` <br>
-![](https://github.com/choijinkyung/TINC/blob/master/img/KakaoTalk_20181031_174303398.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/gameex2.png)
 ```answer) wedding``` <br><br>
 
+## Information of Game
+#Information of each button (Can check the information by tooltip in button)
+![](https://github.com/choijinkyung/TINC/blob/master/img/help1.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/help2.png)
 ## Main Goal
 ![](https://github.com/choijinkyung/TINC/blob/master/img/goal.png)
