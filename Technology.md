@@ -2,6 +2,8 @@
 ## Roles of server and client<br>
 
 ![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
+## Item information
+![](https://github.com/choijinkyung/TINC/blob/master/img/iteminfo.png)
 
 ## Techniques <br>
 ```
@@ -11,5 +13,4 @@
 
  Database - Use JDBC
 
- BGM - Javax
 ```
