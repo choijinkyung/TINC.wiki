@@ -33,6 +33,7 @@ Game Start!!  Example of the game word for (Titanic & Wedding)
 ## Item information
 ![](https://github.com/choijinkyung/TINC/blob/master/img/iteminfo.png)
 ```
+3 ITEMS
 * Show initial consonant
 * Give extra 1 minute
 * Throw dice again
