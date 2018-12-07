@@ -28,7 +28,13 @@ A game that guess a given word with a combination of pictures!
 ```answer) Titanic``` <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex2.png)
 ```answer) wedding``` <br><br>
-
+## Item information
+![](https://github.com/choijinkyung/TINC/blob/master/img/iteminfo.png)
+```
+* Show initial consonant
+* Give extra 1 minute
+* Throw dice again
+```
 ## Information of Game
 #Information of each button (Can check the information by tooltip in button)
 ![](https://github.com/choijinkyung/TINC/blob/master/img/help1.png)
