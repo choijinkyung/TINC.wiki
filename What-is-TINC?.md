@@ -12,7 +12,7 @@ A game that guess a given word with a combination of pictures!
 6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br><br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/game_rule.png)
 
-## Example
+## Contents and Play
 ![](https://github.com/choijinkyung/TINC/blob/master/img/login_screen.png)
 ```
 * Click the login button, enter your name password and start the game!
