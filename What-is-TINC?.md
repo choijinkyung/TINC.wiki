@@ -22,7 +22,10 @@ A game that guess a given word with a combination of pictures!
 <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/rsp2.png)
 <br>
-```Game Start!!  Example of the game word for (Titanic & Wedding)```
+```
+Play **"rock-paper-scissor"** to choose the 1st player
+Game Start!!  Example of the game word for (Titanic & Wedding)
+```
 <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex1.png)
 ```answer) Titanic``` <br>
