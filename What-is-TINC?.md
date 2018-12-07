@@ -10,6 +10,7 @@ A game that guess a given word with a combination of pictures!
 4. Through a combination of pictures, the oppnent **"guesses"** which words the first user has chosen (_within 5 minutes!_)<br>
 5. If the answer is correct, the first user scores **"three points"**, while the opponent scores the **"dice"**.<br>
 6. Repeat 2-5!!! The game is over when either of them **"reaches 20"**.<br><br>
+![](https://github.com/choijinkyung/TINC/blob/master/img/game_rule.png)
 
 ## Example
 ![](https://github.com/choijinkyung/TINC/blob/master/img/login_screen.png)
