@@ -1,4 +1,4 @@
-![](https://github.com/choijinkyung/TINC/blob/master/TINC..png)
+![](https://github.com/choijinkyung/TINC/blob/master/Main.PNG)
 
 # Welcome to TINC (Telepathy IN Creative) ! 
 
