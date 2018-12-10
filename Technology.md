@@ -1,3 +1,8 @@
+
+## Socket Programming <br>
+![](https://github.com/choijinkyung/TINC/blob/master/img/SOCKET.png)
+
+
 ## Technology
 ![](https://github.com/choijinkyung/TINC/blob/master/img/Tech.png)
 
@@ -9,16 +14,6 @@
 > **Tooltip** (Put your mouse cursor on the button to identify information of the button)<br>
 <br>
 
-## Socket Programming <br>
-![](https://github.com/choijinkyung/TINC/blob/master/img/SOCKET.png)
-
 
 ## Techniques <br>
-```
- G.U.I - Java swing
-
- Chat Service, Make Account - Socket Programming for multithread
-
- Database - Use JDBC
-
-```
+![](https://github.com/choijinkyung/TINC/blob/master/img/technology.PNG)
