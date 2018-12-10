@@ -28,9 +28,9 @@ Play <rock-paper-scissor> to choose the 1st player
 Game Start!!  Example of the game word for (Titanic & Wedding)
 ```
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex1.png)
-```answer) Titanic``` <br>
+```answer) Titanic (Combination of : men, women, ship, movie, love, sad)``` <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex2.png)
-```answer) wedding``` <br>
+```answer) wedding (Combination of : men, women, house, anniversal, love) ``` <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/rolldice.png)
 ## Item information
 ![](https://github.com/choijinkyung/TINC/blob/master/img/iteminfo.png)
