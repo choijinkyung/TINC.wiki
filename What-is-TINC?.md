@@ -24,8 +24,10 @@ A game that guess a given word with a combination of pictures!
 ![](https://github.com/choijinkyung/TINC/blob/master/img/rsp2.png)
 <br>
 ```
-Play <rock-paper-scissor> to choose the 1st player
-Game Start!!  Example of the game word for (Titanic & Wedding)
+1) Play <rock-paper-scissor> to choose the 1st player
+2) Game Start!! Choose the word that you want to set questions 
+>Word(Three different level shown)
+>Example of the game word for (Titanic & Wedding)
 ```
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex1.png)
 ```answer) Titanic (Combination of : men, women, ship, movie, love, sad)``` <br>
