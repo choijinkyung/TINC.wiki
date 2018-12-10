@@ -8,9 +8,6 @@
 > **Chat** (Chat with another player)<br>
 > **Tooltip** (Put your mouse cursor on the button to identify information of the button)<br>
 
-## Roles of server and client<br>
-
-![](https://github.com/choijinkyung/TINC/blob/master/img/roleof_serverclient.png)
 
 ## Techniques <br>
 ```
