@@ -39,7 +39,7 @@ Answer) ***Wedding*** (Combination of : male, female, house, anniversal, love) <
 <br><br>
 Now **Second** player Choose a word and start the game.<br>
 Repeat the game until the score(**20**) is reached.<br><br>
-![](https://github.com/choijinkyung/TINC/blob/master/img/winnerloser.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/winnerloser1.png)
 ## Item information
 ![](https://github.com/choijinkyung/TINC/blob/master/img/iteminfo.png)
 
