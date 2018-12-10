@@ -30,10 +30,10 @@ A game that guess a given word with a combination of pictures!
 >Example of the game word for (Titanic & Wedding)
 ```
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex1.png)
-```answer) Titanic (Combination of : male, female, ship, movie, love, sad)``` <br>
+Answer) ***Titanic*** (Combination of : male, female, ship, movie, love, sad) <br>
 <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex2.png)
-```answer) wedding (Combination of : male, female, house, anniversal, love) ``` <br>
+Answer) ***Wedding*** (Combination of : male, female, house, anniversal, love) <br>
 <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/rolldice.png)
 ## Item information
