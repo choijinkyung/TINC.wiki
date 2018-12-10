@@ -1,4 +1,5 @@
-![](https://github.com/choijinkyung/TINC/blob/master/img/memeber_information.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/member1.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/member2.png)
 ```
 name : Seo Jang Won 
 student number : 201735839
