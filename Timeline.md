@@ -14,7 +14,7 @@
 
 11/6 ~ 11/19 : Overall game implementation
 
-11/20 ~ 12/2 : Meet with assistant + Design
+11/20 ~ 12/2 : Design GUI and handle exception
 
 12/3 ~ 12/7 : Try Debuging 
 
