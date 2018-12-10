@@ -14,12 +14,12 @@
 
 11/6 ~ 11/19 : Overall game implementation
 
-11/20 ~ 12/2 : Meet with assistant + BGM + Design
+11/20 ~ 12/2 : Meet with assistant + Design
 
 12/3 ~ 12/7 : Try Debuging 
 
-12/8 ~ 12/11 : Create powerpoint
+12/8 ~ 12/10 : Create powerpoint & final debuging
 
-12/13 : Presentation
+12/11 : Presentation
 
 ```
