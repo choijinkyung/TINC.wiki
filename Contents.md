@@ -39,3 +39,6 @@ Repeat the game until the score(**20**) is reached.<br><br>
 ###  Information of each button (Can check the information by tooltip in button)
 ![](https://github.com/choijinkyung/TINC/blob/master/img/help1.png)
 ![](https://github.com/choijinkyung/TINC/blob/master/img/help2.png)
+<br><br>
+## Demo <br>
+### https://www.youtube.com/watch?v=YQJT0EiYkAU
