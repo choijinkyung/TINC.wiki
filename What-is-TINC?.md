@@ -30,7 +30,9 @@ Game Start!!  Example of the game word for (Titanic & Wedding)
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex1.png)
 ```answer) Titanic``` <br>
 ![](https://github.com/choijinkyung/TINC/blob/master/img/gameex2.png)
-```answer) wedding``` <br><br>
+```answer) wedding``` <br>
+![](https://github.com/choijinkyung/TINC/blob/master/img/diceroll.png)
+<br>
 ## Item information
 ![](https://github.com/choijinkyung/TINC/blob/master/img/iteminfo.png)
 ```
@@ -40,7 +42,7 @@ Game Start!!  Example of the game word for (Titanic & Wedding)
 * Throw dice again
 ```
 ## Information of Game
-#Information of each button (Can check the information by tooltip in button)
+# Information of each button (Can check the information by tooltip in button)
 ![](https://github.com/choijinkyung/TINC/blob/master/img/help1.png)
 ![](https://github.com/choijinkyung/TINC/blob/master/img/help2.png)
 ## Main Goal
