@@ -47,4 +47,4 @@ A game that guess a given word with a combination of pictures!
 ![](https://github.com/choijinkyung/TINC/blob/master/img/help1.png)
 ![](https://github.com/choijinkyung/TINC/blob/master/img/help2.png)
 ## Main Goal
-![](https://github.com/choijinkyung/TINC/blob/master/img/goal.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/maingoal.png)
