@@ -35,3 +35,7 @@ Repeat the game until the score(**20**) is reached.<br><br>
 * Give extra 1 minute
 * Throw dice again
 ```
+## Information of Game
+###  Information of each button (Can check the information by tooltip in button)
+![](https://github.com/choijinkyung/TINC/blob/master/img/help1.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/help2.png)
