@@ -7,6 +7,10 @@
 > **Answerfield** (Type your answer here)<br>
 > **Chat** (Chat with another player)<br>
 > **Tooltip** (Put your mouse cursor on the button to identify information of the button)<br>
+<br>
+
+## Socket Programming <br>
+![](https://github.com/choijinkyung/TINC/blob/master/img/SOCKET.png)
 
 
 ## Techniques <br>
