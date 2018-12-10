@@ -13,7 +13,7 @@ A game that guess a given word with a combination of pictures!
 ![](https://github.com/choijinkyung/TINC/blob/master/img/game_rule.png)
 
 ## Contents and Play
-![](https://github.com/choijinkyung/TINC/blob/master/img/login_screen.png)
+![](https://github.com/choijinkyung/TINC/blob/master/img/mainscreen_join.png)
 ```
 * Click the login button, enter your name password and start the game!
 * Click Join button to make your new account!
