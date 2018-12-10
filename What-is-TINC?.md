@@ -13,6 +13,6 @@ A game that guess a given word with a combination of pictures!
 ![](https://github.com/choijinkyung/TINC/blob/master/img/game_rule.png)
 
 ## Contents and Play
-link
+[Contents & Play](https://github.com/choijinkyung/TINC/wiki/Contents)
 ## Main Goal
 ![](https://github.com/choijinkyung/TINC/blob/master/img/maingoal.png)
